@@ -23,6 +23,8 @@ What is a p-value?
 
   A p-value is produced by a statistical test.
 
+ - What is a probability?
+
 Cross validation
 
   Cross validation is a way of estimating the error rate of a mathematical model
@@ -107,3 +109,14 @@ What is a statistic?
 
   A statistic is a numerical description of observed data
     * For example, if you toss a coin 100 times and count the number of heads, that number is a statistic
+
+Statistical Significance
+
+  Statistical significance refers to a pattern that you observed that would be unlikely to happen in random data.
+
+  For something to be statistically significant requires:
+  - A pattern that you tested
+  - A dataset you tested it in
+  - The threshold to which you compared its p-value (often 0.05)
+
+ - What is a p-value?
