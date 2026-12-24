@@ -1,8 +1,22 @@
 # Some information about Artificial Intelligence
 
-What is AI?
+What is an AI?
 
   An artificial intelligence is a computer system that has been trained on data to make decisions.
+
+What is an AI model?
+
+  An artificial intelligence model is a set of instructions and weights telling a computer system how to make decisions
+
+  Usualy, a model will be trained using data
+
+ - What is an AI?
+
+What is machine learning?
+
+  Machine learning is the process of using data to train an AI model
+
+ - What is an AI model?
 
 AI uses patterns
 
@@ -12,7 +26,7 @@ AI uses patterns
 
   For example, if we flip a fair, random coin N times, we will get a sequence of N results. Then the result of the next flip has a 1/2 chance of being heads and a 1/2 chance of being tails. If we ask an AI to use that information to predict the next result, then whether the AI predicts heads or tails, that result will have a 1/2 chance of being incorrect.
 
- - What is AI?
+ - What is an AI?
 
 We want AI models to be generalizable
 
@@ -22,7 +36,7 @@ We want AI models to be generalizable
 
   In the cases where someone wants a tool that memorizes the answers, they don't usually train an AI for that task.
 
- - What is AI?
+ - What is an AI model?
 
 More complicated models benefit from more data
 
@@ -54,7 +68,7 @@ Decision trees
 
   A decision tree is a type of AI model. When a tree makes a prediction about a specific datapoint, it evaluates a series of yes/no questions until it arrives an answer.
 
- - What is AI?
+ - What is an AI?
 
 Gradient descent
 
@@ -100,7 +114,7 @@ What is a loss function?
 
   * If we show it an apple and it says "chair". we might assign that a loss of 1.
 
- - What is AI?
+ - What is an AI?
 
 What is a gradient?
 
@@ -602,7 +616,7 @@ Knowledge distillation
 
   Knowledge distillation refers to using a larger model (called a teacher) to train a smaller model (called a student). This usually generates better performance than directly training the small model.
 
- - What is AI?
+ - What is an AI?
 
 Machine learning scaling law
 

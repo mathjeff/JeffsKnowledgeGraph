@@ -14,7 +14,7 @@ Neural networks
 
   Neural networks can model many different functions and can be trained.
 
- - What is AI?
+ - What is an AI model?
 
 What is a deep neural network?
 
